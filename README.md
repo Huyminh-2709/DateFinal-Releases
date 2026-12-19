@@ -9,6 +9,14 @@
 
 ---
 
+## Android 3.1.2 V1
+
+[Tải APK 3.1.2v1 cho Android 10 trở lên](https://github.com/Huyminh-2709/DateFinal-Releases/releases/download/v3.1.2v1/DateWecherFinal-3.1.2v1.apk) · [Ghi chú phát hành](https://github.com/Huyminh-2709/DateFinal-Releases/releases/tag/v3.1.2v1)
+
+- **Trang chủ** có sáu lối tắt và ô tìm kiếm hỗ trợ gõ không dấu.
+- **Nền động** cho phép tắt riêng đồng hồ kim, giờ số hoặc cả hai và chọn từng thành phần còn lại. Nhấn **Xem trước và đặt hình nền** để áp dụng.
+- **Cài đặt → Cập nhật ứng dụng** hiển thị dung lượng đã tải, có nút hủy và thử lại. Nếu bản cũ gặp lỗi tải, mở APK ở trên để cập nhật trực tiếp, giữ nguyên ứng dụng cũ trên máy.
+
 > [!IMPORTANT]
 > ## 📢 Thông báo chính thức đổi tên ứng dụng: DateFinal → DateWecher Final
 >
@@ -20,7 +28,7 @@
 
 ---
 
-## ✨ Có gì mới ở DateWecher Final 3.0.1 (ersionCode = 24)
+## ✨ Có gì mới ở DateWecher Final 3.0.1 (versionCode = 24)
 
 - **Đổi tên & Biểu tượng mới đồng bộ**: Cập nhật tên **DateWecher Final** và biểu tượng đồng hồ trăng khuyết bầu trời đêm (.ico đa kích thước 16..256 px làm nét trên Windows, Adaptive Icon trên Android).
 - **Thêm nhiều phông chữ & Nhập Font tùy ý (.ttf / .otf / .ttc)**: Bổ sung *Times New Roman*, *Arial*, *Georgia*, *Calibri / Condensed*, *Consolas / Light Sans* và nút nhập phông chữ tùy chọn cho cả **Đồng hồ** và **Chữ ký**.
@@ -32,8 +40,8 @@
   - **Windows 10/11**: Nhân **C99 (datefinal_fx.dll)** biên dịch bằng Zig 0.17.1 phủ đủ 7 hiệu ứng với mảng cấu trúc cố định (0 cấp phát heap mỗi khung hình) + giới hạn QPixmapCache.
   - **Android**: Bộ thu hồi bộ nhớ tự động MemoryOptimizer (ComponentCallbacks2) + giới hạn LruCache phông chữ & bitmap tiết kiệm RAM.
 
-## 📦 Tải về phiên bản mới nhất (3.0.1)
+## 📦 Tải về
 
-- **Android (APK):** [DateWecherFinal-3.0.1.apk](https://github.com/Huyminh-2709/DateFinal-Releases/releases/latest/download/DateWecherFinal-3.0.1.apk) *(từ Android 10 / API 29 trở lên)*
-- **Windows 10 / 11 (EXE):** [DateWecherFinal-Win11-3.0.1.exe](https://github.com/Huyminh-2709/DateFinal-Releases/releases/latest/download/DateWecherFinal-Win11-3.0.1.exe)
-- **Tất cả bản phát hành:** [GitHub Releases](https://github.com/Huyminh-2709/DateFinal-Releases/releases)
+- [Android 3.1.2v1 · APK](https://github.com/Huyminh-2709/DateFinal-Releases/releases/download/v3.1.2v1/DateWecherFinal-3.1.2v1.apk)
+- [Windows 10/11 3.1.2 · EXE](https://github.com/Huyminh-2709/DateFinal-Releases/releases/download/v3.1.2/DateWecherFinal-Win11-3.1.2.exe)
+- [Tất cả bản phát hành](https://github.com/Huyminh-2709/DateFinal-Releases/releases)
